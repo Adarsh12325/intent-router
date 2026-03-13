@@ -1,0 +1,8 @@
+services:
+  intent-router:
+    build: .
+    container_name: intent-router
+    env_file:
+      - .env
+    stdin_open: true
+    tty: true
